@@ -2,7 +2,7 @@
   "name": "monorepo-with-lerna-bootstrap",
   "private": true,
   "devDependencies": {
-    "lerna": "^6.1.0"
+    "lerna": "^10.1.3"
   },
   "scripts": {
     "bootstrap": "lerna bootstrap",
